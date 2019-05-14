@@ -4,7 +4,7 @@ wiki書くだけのリポジトリ
 
 ## よく見ているサイト
 
-[Unityリファレンス](https://docs.unity3d.com/ja/2019.1/ScriptReference/index.html）
+[Unityリファレンス](https://docs.unity3d.com/ja/2019.1/ScriptReference/index.html)
 
 [テラシュールブログ](http://tsubakit1.hateblo.jp/)
 
