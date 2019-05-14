@@ -4,6 +4,8 @@ wiki書くだけのリポジトリ
 
 ## よく見ているサイト
 
+[Unityリファレンス](https://docs.unity3d.com/ja/2019.1/ScriptReference/index.html）
+
 [テラシュールブログ](http://tsubakit1.hateblo.jp/)
 
 [(:3 kanのメモ帳](http://kan-kikuchi.hatenablog.com/)
@@ -12,3 +14,6 @@ wiki書くだけのリポジトリ
 
 [Unity-Excel-Importer-Maker](https://github.com/tsubaki/Unity-Excel-Importer-Maker)  
 Exsel→SriptableObjectの変換をしてくれる
+
+[SourceTreeにおける.gitignore設定方法と注意点](https://qiita.com/hainare/items/81435ac6912f2976cc9f)  
+SouceTreeでの操作方法+gitignoreの設定方法
