@@ -10,4 +10,5 @@ wiki書くだけのリポジトリ
 
 ## 参考もしくは使わせてもらっているコードもしくはアセットなど
 
-[Unity-Excel-Importer-Maker](https://github.com/tsubaki/Unity-Excel-Importer-Maker)
+[Unity-Excel-Importer-Maker](https://github.com/tsubaki/Unity-Excel-Importer-Maker)  
+Exsel→SriptableObjectの変換をしてくれる
