@@ -25,4 +25,5 @@ Library/
 Logs/
 Packages/
 Temp/
+Obj/
 ```
