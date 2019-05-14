@@ -26,4 +26,5 @@ Logs/
 Packages/
 Temp/
 obj/
+.vs/
 ```
